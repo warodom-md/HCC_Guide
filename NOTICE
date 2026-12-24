@@ -1,0 +1,20 @@
+HCC BCLC 2025/2026 Staging & Treatment Guide
+Copyright (c) 2026 Warodom Phaenthong, M.D.
+
+The app's source code, layout and staging logic are licensed under the
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0).
+The full licence text is in the LICENSE file and at
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+No warranty. The app is decision support for healthcare professionals. It does not replace the
+source guidelines, multidisciplinary tumor board (MDT) evaluation, local transplant criteria, or
+clinical judgement.
+
+Not covered by this licence:
+- Staging criteria, treatment pathways, systemic sequencing and the CUSE framework are adapted from
+  Reig M, Sanduzzi-Zamparelli M, Forner A, et al. "BCLC strategy for prognosis prediction and
+  treatment recommendations: The 2025 update." Journal of Hepatology. 2026;84(3):631-654
+  (DOI: 10.1016/j.jhep.2025.10.020) and www.bclccuse.ai.
+- Liver transplantation contraindications are summarised from AASLD and EASL evaluation guidelines.
+- Guideline content belongs to its publishers and is summarised, not reproduced verbatim.
+- No source PDFs are included in this repository.
